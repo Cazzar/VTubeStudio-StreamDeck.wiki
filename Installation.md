@@ -14,13 +14,13 @@ Firstly, we need to obtain the [latest release][release] from the GitHub release
 
 Once you have downloaded the plugin file, installation and updating should be as simple as running the file, it will automatically open with StreamDeck application giving you the following warning:
 
-![Stream deck warning on install](/assets/streamdeck-install.png)
+![Stream deck warning on install](https://github.com/Cazzar/VTubeStudio-StreamDeck/blob/main/assets/streamdeck-install.png)
 
 To proceed with the installation click the _Install_ button.
 
 Once you have the StreamDeck plugin installed, you should see a new set of Actions you can use for the Streamdeck labelled "VTubeStudio [Cazzar]"
 
-![Stream Deck actions list showing new actions](/assets/streamdeck-actions.png)
+![Stream Deck actions list showing new actions](https://github.com/Cazzar/VTubeStudio-StreamDeck/blob/main/assets/streamdeck-actions.png)
 
 ## Configuring VTubeStudio
 
@@ -28,7 +28,7 @@ If you have never used a plugin for VTubeStudio before, you will need to enable 
 
 Once we are inside the settings, we need to scroll down the the "VTubeStudio Plugins" section, by default "Start API" is turned __OFF__ we will need to have this turned which will look like this:
 
-![VTubeStudio settings with plugins enabled](/assets/vtubestudio-settings.png)
+![VTubeStudio settings with plugins enabled](https://github.com/Cazzar/VTubeStudio-StreamDeck/blob/main/assets/vtubestudio-settings.png)
 
 > **NOTE:** Currently it is required that VTubeStudio and the streamdeck are running on the same machine and the port is set to 8001.
 
@@ -44,7 +44,7 @@ All of the actions require connecting directly to VTubeStudio so the first time 
 
 You will first see the prompt once you have added the first action in the StreamDeck interface:
 
-![VTubeStudio showing the plugin connection request](/assets/vtubestudio-plugin-request.png)
+![VTubeStudio showing the plugin connection request](https://github.com/Cazzar/VTubeStudio-StreamDeck/blob/main/assets/vtubestudio-plugin-request.png)
 
 To allow the StreamDeck to connect, simply click _Allow_
 
