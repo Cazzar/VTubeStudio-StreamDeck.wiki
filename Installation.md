@@ -6,7 +6,7 @@ Here I am assuming that we already have the StreamDeck application running and f
 
 I have tested this with the first generation StreamDeck (15 buttons) though it should work on all StreamDeck.
 
-## Installation
+## Installation (non-elgato store only)
 
 Here I am going to walk through installing the VTubeStudio StreamDeck plugin.
 
